@@ -26,3 +26,6 @@ Renshin 是一款面向 CTF 的 Windows x64 逆向分析工作台。拖入 Windo
 ![Renshin 功能流程图](./renshin-workflow.png)
 
 详细操作、快捷键和已验证的壳版本见压缩包内的《使用说明.md》。
+
+## 操作界面
+<img width="926" height="587" alt="image" src="https://github.com/user-attachments/assets/53e0f939-3a78-4fee-9ac3-d7d888e67f7e" />
