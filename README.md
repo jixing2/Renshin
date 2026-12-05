@@ -4,7 +4,8 @@ Renshin 是一款运行在 Windows x64 上的 CTF 逆向分析工作台，支持
 
 **[下载 Windows x64 版](https://github.com/jixing2/Renshin/releases)** · [快速开始](#快速开始) · [主要功能](#主要功能) · [查找原始入口点](#查找原始入口点)
 
-<img width="918" height="578" alt="Renshin 逆向分析工作台主界面" src="https://github.com/user-attachments/assets/c4c58ddd-4ff0-4413-9462-a4672d8b49bd" />
+<img width="932" height="587" alt="image" src="https://github.com/user-attachments/assets/59b985f8-9b53-4fe2-abb4-db3b7ed2ee76" />
+
 
 ## 快速开始
 
